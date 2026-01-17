@@ -1,0 +1,89 @@
+@media(max-width:768px) {
+  body {
+    /* background-color: #2ce429; */
+  }
+
+  body {
+    max-width: 616px;
+  }
+
+  main {
+    .time {
+      /* display: flex; */
+      /* flex-direction: column; */
+      /* align-items: flex-start; */
+      /* gap: 16px; */
+      /* width: 536px; */
+
+      h2 {
+        /* width: 488px; */
+        /* height: 20px; */
+        /* color: #7A284E; */
+
+      }
+
+      li {
+        /* width: 448px; */
+      }
+
+
+
+    }
+
+    .ingredients {
+      /* width: 536px; */
+
+      h2 {
+        /* width: 536px; */
+      }
+
+      ul {
+        /* width: 536px; */
+      }
+
+      li {
+        /* width: 496px; */
+      }
+    }
+
+    .instructions {
+      h2 {
+        /* width: 536px; */
+      }
+
+      li {
+        /* width: 496px; */
+        /* height: 72px; */
+      }
+    }
+
+    .nutrition {
+      h2 {
+        /* width: 536px; */
+      }
+
+      table {
+        /* width: 536px; */
+        /* height: 292px; */
+
+        caption {
+          /* width: 536px; */
+          /* height: 48px; */
+        }
+
+      }
+    }
+  }
+}
+
+/* @media(max-width:1000px){
+    header{
+
+        h1{
+         color: #ed0e0e;
+        } 
+       
+
+          
+    }
+ } */

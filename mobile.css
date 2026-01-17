@@ -1,0 +1,82 @@
+@media(max-width:500px) {
+    body {
+        /* background-color: #2ce429; */
+        padding: 0 0 40px 0;
+    }
+
+    html {
+        padding-top: 0;
+    }
+
+    header {
+        img {
+            border-radius: 0;
+        }
+
+        h1 {
+            font-size: 36px;
+        }
+
+        h1,
+        p {
+            margin-left: 32px;
+            margin-right: 32px;
+        }
+
+    }
+
+    section {
+        margin-left: 32px;
+        margin-right: 32px;
+    }
+
+    main {
+        .time {
+            margin-block-end: 32px;
+            ul {
+                padding-left: 0;
+                list-style: none;
+                
+            }
+
+            li {
+                padding-left: 40px;
+                /* background-color: #1ce047; */
+                position: relative;
+            }
+
+            li::before {
+                content: "";
+                width: 4px;
+                height: 4px;
+                background: #7A284E;
+                display: block;
+                border-radius: 50%;
+                position: absolute;
+                top: 50%;
+                left: 8px;
+                transform: translateY(-50%);
+            }
+        }
+
+        .ingredients {
+            li {
+                padding: 0px 0px 0px 16px;
+                margin-bottom: 8px;
+            }
+        }
+
+        .instructions {
+            h2 {
+                margin-top: 32px;
+            }
+
+            li {
+                margin-bottom: 8px;
+                padding: 0px 0px 0px 16px;
+            }
+        }
+
+    }
+
+}
